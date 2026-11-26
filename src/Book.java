@@ -13,6 +13,7 @@ public class Book {
         System.out.println(title + "by" + author + "("+year+")");
     }
     // TODO 3: boolean isAvailable() returns available
+    
     // TODO 4: void borrow()         sets available to false
     // TODO 5: void returnBook()     sets available to true
 
